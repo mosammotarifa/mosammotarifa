@@ -7,7 +7,7 @@
 
 <!-- ========== INTRO ========== -->
 
-<h1 align="center">Hey there! 👋 I'm Anu</h1>
+<h1 align="center">Hey there! 👋 I'm Arifa</h1>
 
 <h3 align="center">
   💻 Full-Stack Web Developer | Building Modern Web Experiences 🚀
