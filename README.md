@@ -1,16 +1,13 @@
-## Hi there 👋
+💻 Full-Stack Web Developer
 
-<!--
-**mosammotarifa/mosammotarifa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a passionate Full-Stack Web Developer who loves building modern, responsive, and scalable web applications.
 
-Here are some ideas to get you started:
+🔭 Currently building full-stack web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Continuously learning and exploring modern web technologies.
+
+💡 Interested in frontend development, backend development, and problem-solving.
+
+💳 Experienced with integrating payment systems using Stripe.
+
+🚀 Interested in building real-world projects and collaborating with developers.
