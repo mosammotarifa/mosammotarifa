@@ -85,7 +85,7 @@ Building a modern web application using Next.js, TypeScript, Tailwind CSS, Node.
 - Database integration and management.
 - Improving performance and user experience.
 
-🔗 **Live Demo:** https://github.com/mosammotarifa/carwash-client
+🔗 **Live Demo:** https://carwash-client-tau.vercel.app
 
 ---
 
