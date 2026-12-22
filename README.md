@@ -75,7 +75,7 @@ I love exploring modern technologies, solving real-world problems, and creating 
 
 ## 🔥 Current Project
 
-🚧 **Currently working on:** [Your Project Name]
+🚧 **Currently working on:** Car-Wash
 
 Building a modern web application using Next.js, TypeScript, Tailwind CSS, Node.js, and MongoDB.
 
@@ -85,7 +85,7 @@ Building a modern web application using Next.js, TypeScript, Tailwind CSS, Node.
 - Database integration and management.
 - Improving performance and user experience.
 
-🔗 **Live Demo:** [Add your project URL]
+🔗 **Live Demo:** https://github.com/mosammotarifa/carwash-client
 
 ---
 
