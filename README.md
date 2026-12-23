@@ -75,7 +75,7 @@ I love exploring modern technologies, solving real-world problems, and creating 
 
 ## 🔥 Current Project
 
-🚧 **Currently working on:** Car-Wash
+🚧 **Currently working on:** learnhub
 
 Building a modern web application using Next.js, TypeScript, Tailwind CSS, Node.js, and MongoDB.
 
@@ -85,7 +85,7 @@ Building a modern web application using Next.js, TypeScript, Tailwind CSS, Node.
 - Database integration and management.
 - Improving performance and user experience.
 
-🔗 **Live Demo:** https://carwash-client-tau.vercel.app
+🔗 **Live Demo:** https://learnhub-frontend-y206.onrender.com
 
 ---
 
@@ -130,23 +130,23 @@ Building a modern web application using Next.js, TypeScript, Tailwind CSS, Node.
 <table>
   <tr>
     <td width="50%">
-      <h3 align="center">🚀 Project One</h3>
+      <h3 align="center">🚀 jobhub</h3>
       <p align="center">
         A short description of your project and what problem it solves.
       </p>
       <p align="center">
-        <a href="YOUR_PROJECT_LINK">Live Demo</a> ·
-        <a href="YOUR_REPOSITORY_LINK">Source Code</a>
+        <a href="https://jobhub-frontend-1jf8.onrender.com">Live Demo</a> ·
+        <a href="https://github.com/mosammotarifa/jobhub-frontend">Source Code</a>
       </p>
     </td>
     <td width="50%">
-      <h3 align="center">💻 Project Two</h3>
+      <h3 align="center">💻 pizzahub</h3>
       <p align="center">
         A short description of your second project and its key features.
       </p>
       <p align="center">
-        <a href="YOUR_PROJECT_LINK">Live Demo</a> ·
-        <a href="YOUR_REPOSITORY_LINK">Source Code</a>
+        <a href="https://pizzahub-frontend-vr6v.onrender.com">Live Demo</a> ·
+        <a href="https://github.com/mosammotarifa/pizzahub-frontend">Source Code</a>
       </p>
     </td>
   </tr>
