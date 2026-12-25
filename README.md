@@ -135,7 +135,7 @@ Building a modern web application using Next.js, TypeScript, Tailwind CSS, Node.
         A short description of your project and what problem it solves.
       </p>
       <p align="center">
-        <a href="https://jobhub-frontend-1jf8.onrender.com">Live Demo</a> ·
+        <a href="https://jobhub-frontend-lovat.vercel.app">Live Demo</a> ·
         <a href="https://github.com/mosammotarifa/jobhub-frontend">Source Code</a>
       </p>
     </td>
