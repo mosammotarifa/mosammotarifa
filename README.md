@@ -145,7 +145,7 @@ Building a modern web application using Next.js, TypeScript, Tailwind CSS, Node.
         A short description of your second project and its key features.
       </p>
       <p align="center">
-        <a href="https://pizzahub-frontend-vr6v.onrender.com">Live Demo</a> ·
+        <a href="https://pizzahub-frontend-lovat.vercel.app">Live Demo</a> ·
         <a href="https://github.com/mosammotarifa/pizzahub-frontend">Source Code</a>
       </p>
     </td>
