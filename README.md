@@ -25,16 +25,16 @@
 
 ## 👨‍💻 About Me
 
-I'm Anu, a passionate Full-Stack Web Developer who enjoys transforming ideas into functional, beautiful, and user-friendly web applications.
+I'm Arifa, a passionate Full-Stack Web Developer who enjoys transforming ideas into functional, beautiful, and user-friendly web applications.
 
 I love exploring modern technologies, solving real-world problems, and creating digital experiences that make people's lives easier.
 
-- 🔭 Currently building modern full-stack web applications.
-- 🌱 Learning and improving my skills in Next.js and TypeScript.
-- 💡 Interested in clean UI, scalable backend systems, and modern web architecture.
-- 💳 Exploring secure payment integrations with Stripe.
-- ⚡ I enjoy learning by building real-world projects.
-- 🎯 Always working to become a better developer.
+-  Currently building modern full-stack web applications.
+- Learning and improving my skills in Next.js and TypeScript.
+-  Interested in clean UI, scalable backend systems, and modern web architecture.
+-  Exploring secure payment integrations with Stripe.
+-  I enjoy learning by building real-world projects.
+-  Always working to become a better developer.
 
 ---
 
